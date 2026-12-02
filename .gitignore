@@ -1,0 +1,46 @@
+# --- Go Binaries & Build Artifacts ---
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Output of the go coverage tool, specifically when used with LiteIDE
+*.out
+coverage.html
+coverage.txt
+coverage.xml
+*.coverprofile
+profile.cov
+
+# Test binary, built with `go test -c`
+*.test
+
+# Go workspace file (if used locally rather than shared)
+go.work
+go.work.sum
+
+# Environment variables
+.env
+
+# --- GoLand / JetBrains IDE ---
+# Option A: Ignore the entire .idea folder (Recommended for most teams)
+.idea/
+*.iml
+
+# Option B: If your team shares GoLand run configurations & code styles,
+# comment out ".idea/" above and uncomment the specific exclusions below:
+# .idea/**/workspace.xml
+# .idea/**/tasks.xml
+# .idea/**/usage.statistics.xml
+# .idea/**/dictionaries
+# .idea/**/shelf
+# .idea/**/dataSources/
+# .idea/**/dataSources.ids
+# .idea/**/dataSources.local.xml
+# .idea/**/sqlDataSources.xml
+# .idea/**/dynamic.xml
+# .idea/**/httpRequests/
+# .idea/sonarlint/
+# *.iws
